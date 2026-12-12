@@ -14,30 +14,18 @@ The analysis covers the selected **COVID-19** period from **11 March 2020 to 6 M
 The repository is organised to separate the source data, SQL scripts, and supporting visual outputs.
 
 ```text
-Layoffs-EDA-MySQL/
-│
-├── Data/
-│   └── layoffs.csv
-│
-├── SQL/
-│   ├── Data Cleaning.sql
-│   └── Exploratory Data Analysis.sql
-│
-├── Visualizations/
-│   └── [charts and graphs]
-│
-└── README.md
+├── data/           # Raw Kaggle dataset & final standardized dataset (.csv)
+├── images/         # SQL query code visuals & execution result screenshots
+├── scripts/        # MySQL scripts for data cleaning (SQL-01) and EDA (SQL-02)
+└── README.md       # Project documentation, methodology, KPIs, and insights
 ```
 
 ## 3. Data Structure Overview
 
-### Dataset at a Glance
+### Dataset Information
 
-| Attribute | Description |
-|---|---|
-| Source | Kaggle |
-| Dataset | Layoffs (Updated 2024 Version) |
-| Columns | 9 |
+- **Source**   :  Kaggle
+- **Dataset**  :  Layoffs (Updated 2024 Version)
 
 ### Data Dictionary
 
