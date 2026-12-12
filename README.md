@@ -113,7 +113,7 @@ The cleaned dataset contains **383,659 recorded layoffs** across **1,628 compani
 | Total Recorded Layoffs | 383,659 |
 | Average Layoffs per Record | 237.27 |
 | Companies with a Recorded 100% Layoff | 115 (7.06%) |
-| Companies with at Least One Above-Average Layoff Percentage Record | 442 (27.15%) |
+| Companies with Layoff Percentage above the Average  | 442 (27.15%) |
 
 ## 6. Insights Deep Dive
 
@@ -166,9 +166,9 @@ The five countries with the highest recorded layoffs are:
 |---|---:|---:|
 | United States | 256,559 | 66.87% |
 | India | 35,993 | 9.38% |
-| Netherlands | 17,220 | — |
-| Sweden | 11,264 | — |
-| Brazil | 10,391 | — |
+| Netherlands | 17,220 | 4.49% |
+| Sweden | 11,264 | 2.94% |
+| Brazil | 10,391 | 2.71% |
 
 The United States accounts for approximately two-thirds of all recorded layoffs in the dataset. India is the second-largest country by total layoffs.
 
@@ -214,26 +214,10 @@ Post-IPO companies recorded **204,132 layoffs**, the highest total among the com
 
 This is a comparison of total recorded layoffs by stage. It does not, by itself, establish that company stage is correlated with an individual company's likelihood or rate of layoffs. The number of companies and records represented in each stage can affect the totals.
 
-## 7. Recommendations
-
-The findings suggest several areas for further monitoring and investigation:
-
-1. **Monitor Industry-level Layoff Trends:** Pay closer attention to industries with high layoff volumes, particularly Consumer and Retail, and track whether their contributions change over time.
-2. **Examine Geographical Concentration:** Investigate the factors behind the high share of layoffs recorded in the United States and monitor major employment centres such as Bengaluru.
-3. **Track Changes Over Time:** Use monthly and yearly reporting to identify periods of unusually high layoff activity and monitor whether those patterns persist.
-4. **Compare Company Stages Using Normalised Metrics:** Alongside total layoffs, compare the number of companies affected and average layoffs per record to avoid relying on totals alone.
-5. **Investigate Funding and Layoffs Together:** Compare each company's highest recorded funding with its cumulative layoffs as an exploratory exercise. Funding and layoffs may refer to different points in time, so the comparison should not be interpreted as evidence of causation.
-
-These recommendations are intended to guide further analysis and monitoring. The dataset alone does not identify the causes behind individual layoff decisions.
-
-## 8. Caveats and Assumptions
+## 7. Caveats and Assumptions
 
 - **Dataset Coverage:** The analysis reflects the records available in the selected Kaggle dataset and does not necessarily represent every layoff event during the period.
 - **Missing Values:** Some records may not contain layoff counts, layoff percentages, dates, industries, company stages, or funding values. Aggregate functions such as `SUM()` and `AVG()` ignore NULL values.
 - **Record-level vs. Company-level Measures:** A company may appear in multiple records. Total layoffs by company combine its recorded events; they do not represent a single layoff event.
 - **Layoff Percentages:** The percentage field is stored as a decimal, where `1` represents 100%. A reported 100% layoff does not independently verify the company's subsequent operating status.
 - **Workforce Size:** The dataset does not provide a consistent employee headcount for every company. Therefore, total layoffs cannot be used to compare the relative workforce impact across companies without additional data.
-- **Funding Comparisons:** The highest funding value and the sum of layoffs for a company may relate to different dates. Their relationship should be treated as descriptive, not causal.
-- **Company-stage Comparisons:** Higher total layoffs for a stage may reflect the number of companies or records in that category. Totals alone do not establish correlation or risk.
-- **Date Coverage and Reconciliation:** The selected analysis period is 11 March 2020 to 6 March 2023. The reported yearly totals add up to 383,159, which is 500 fewer than the overall total of 383,659. This difference should be reconciled, including by checking records with missing dates, before treating the yearly breakdown as a complete partition of the overall total.
-- **Contribution Percentages:** Industry and country contributions use total layoffs across the dataset as the denominator. Where category values are NULL, the displayed category percentages may not add up to 100%.
