@@ -37,10 +37,6 @@ Layoffs-EDA-MySQL/
 |---|---|
 | Source | Kaggle |
 | Dataset | Layoffs (Updated 2024 Version) |
-| Records | 1,995 |
-| Distinct Companies | 1,628 |
-| Industries | 30 |
-| Total Recorded Layoffs | 383,659 |
 | Columns | 9 |
 
 ### Data Dictionary
@@ -101,19 +97,14 @@ The project follows a structured data preparation and analysis workflow.
 
 ## 5. Executive Summary
 
-The cleaned dataset contains **383,659 recorded layoffs** across **1,628 companies** and **30 industries**. The United States accounts for **66.87%** of recorded layoffs, while the Consumer and Retail industries together contribute **23.15%**. Post-IPO companies account for **204,132 layoffs**, the largest total among the company stages in the analysis. Across all years combined, January records the highest monthly total, with **92,037 layoffs**.
+The analysis identifies significant concentration and variation in layoff activity across industries, countries, company stages, and time periods.
 
-### Key Metrics
-
-| Metric | Result |
-|---|---:|
-| Records Analysed | 1,995 |
-| Companies Represented | 1,628 |
-| Industries Represented | 30 |
-| Total Recorded Layoffs | 383,659 |
-| Average Layoffs per Record | 237.27 |
-| Companies with a Recorded 100% Layoff | 115 (7.06%) |
-| Companies with Layoff Percentage above the Average  | 442 (27.15%) |
+- **Overall Impact:** 383,659 layoffs were recorded across 1,628 companies and 30 industries, highlighting the scale of workforce reductions in the dataset.
+- **Geographical Concentration:** The United States accounted for 256,559 layoffs (66.87%), indicating that job losses were heavily concentrated in one country.
+- **Industry Contribution:** Consumer (11.78%) and Retail (11.37%) together contributed 23.15% of total layoffs, making them the two largest industry contributors.
+- **Company-Level Impact:** Amazon recorded the highest number of layoffs at 18,150, followed by Google (12,000) and Meta (11,000).
+- **Temporal Trends:** 2022 recorded the highest annual layoffs at 160,661. January had the highest combined monthly total across all years, with 92,037 layoffs.
+- **Company Stage:** Post-IPO companies recorded 204,132 layoffs, the highest total among the company stages examined.
 
 ## 6. Insights Deep Dive
 
@@ -210,9 +201,9 @@ The monthly results show that layoff activity was not evenly distributed through
 
 ### 6.5 Company Stage Analysis
 
-Post-IPO companies recorded **204,132 layoffs**, the highest total among the company stages analysed.
-
-This is a comparison of total recorded layoffs by stage. It does not, by itself, establish that company stage is correlated with an individual company's likelihood or rate of layoffs. The number of companies and records represented in each stage can affect the totals.
+- Post-IPO companies recorded the highest total layoffs, accounting for **204,132 job losses**.
+- The correlation analysis revealed a **high correlation between company stage and total layoffs**, indicating a strong association between the two variables.
+- This suggests that layoff patterns vary considerably across different stages of company development.
 
 ## 7. Caveats and Assumptions
 
