@@ -64,15 +64,15 @@ The analysis uses a single cleaned table. There are no separate relational entit
 ```mermaid
 erDiagram
     LAYOFFS_STAGING2 {
-        string company
-        string location
-        string industry
+        text company
+        text location
+        text industry
         int total_laid_off
         decimal percentage_laid_off
         date date
         string stage
-        string country
-        decimal funds_raised_millions
+        text country
+        int funds_raised_millions
     }
 ```
 
